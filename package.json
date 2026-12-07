@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "node app.js"
   },
   "repository": {
     "type": "git",
@@ -18,6 +20,7 @@
   },
   "homepage": "https://github.com/dzingusk-web/motohub#readme",
   "dependencies": {
+    "axios": "^1.22.0",
     "dotenv": "^18.0.10",
     "ejs": "^7.0.2",
     "express": "^4.21.2"
